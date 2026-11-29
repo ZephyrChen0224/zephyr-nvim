@@ -4,3 +4,4 @@
 
 -- 与系统剪贴板同步
 vim.opt.clipboard = "unnamedplus"
+vim.opt.timeoutlen = 200
